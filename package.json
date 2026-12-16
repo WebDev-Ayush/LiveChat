@@ -1,7 +1,7 @@
 {
-  "name": "chatroom",
+  "name": "livechat",
   "version": "1.0.0",
-  "description": "## chat room",
+  "description": "A real-time chatroom built with React, Node.js, Express, Socket.IO and MongoDB.",
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -11,14 +11,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AdrianHsu/chatroom.git"
+    "url": "git+https://github.com/WebDev-Ayush/LiveChat.git"
   },
-  "author": "adrianhsu",
+  "author": "Ayush Bisht <https://github.com/WebDev-Ayush>",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/AdrianHsu/chatroom/issues"
+    "url": "https://github.com/WebDev-Ayush/LiveChat/issues"
   },
-  "homepage": "https://github.com/AdrianHsu/chatroom#readme",
+  "homepage": "https://github.com/WebDev-Ayush/LiveChat#readme",
   "dependencies": {
     "@babel/cli": "^7.0.0-beta.47",
     "@babel/core": "^7.0.0-beta.47",
